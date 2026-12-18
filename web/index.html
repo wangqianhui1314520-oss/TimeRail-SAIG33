@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#403051">
+<title>十年见 · 时光列车</title>
+<link rel="icon" href="/art/postman.svg">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/importer.css">
+<script defer src="/journey.js"></script>
+<script defer src="/letter.js"></script>
+<script defer src="/platform.js"></script>
+<script defer src="/importer.js"></script>
+<script defer src="/app.js"></script>
+</head>
+<body>
+<canvas id="world" aria-hidden="true"></canvas><div id="shade"></div>
+<header>
+<a href="/" id="brand"><svg viewBox="0 0 24 24" width="27" height="27" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M6 1h12v2h3v14h-2v2h-2v1h2v2h2v1h-5v-2H8v2H3v-1h2v-2h2v-1H5v-2H3V3h3zM8 3v1h8V3zm-2 3v5h5V6zm7 0v5h5V6zM6 14v2h3v-2zm9 0v2h3v-2z"/></svg>Mark印 <span>时间胶囊</span></a>
+<nav><button id="music" title="音乐"></button><button id="motion" title="暂停动画"></button><button id="help" aria-label="乘车指南">?</button></nav>
+</header>
+<main id="app"></main>
+<footer><button id="ai" aria-label="切换 AI 模式" aria-haspopup="dialog">检查 AI…</button><span id="credit">原创像素场景 · AI 辅助绘制</span></footer>
+<dialog id="modal" class="panel">
+ <button id="cross" class="btn small" aria-label="关闭窗口">×</button>
+ <div id="inside"></div>
+</dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>需开启浏览器的 JavaScript 才能上车。</noscript>
+</body></html>

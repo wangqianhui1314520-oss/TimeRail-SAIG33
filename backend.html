@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>后台运行面板 · 十年见</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f1e5;color:#30243b;font:15px/1.6 "Microsoft YaHei",sans-serif}
+main,nav{width:min(1080px,92%);margin:auto}header{background:#32273f;color:#fff6e3;border-bottom:4px solid #f2b950}nav,section,aside,footer{display:flex;align-items:center;justify-content:space-between;gap:16px}
+nav{padding:16px 0;font-weight:bold;letter-spacing:1px}nav strong{font-size:18px}nav span{color:#efcb89}
+section{padding:27px 0 18px}h1,h2{margin:0}h1{font-size:32px;letter-spacing:1px}h2{font-size:18px}
+p{margin:2px 0;color:#6e6170}a{color:#fff7dd;background:#32273f;padding:9px 18px;border-radius:6px;text-decoration:none;border:2px solid #211729;box-shadow:0 3px #f3b64b}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+article,.sheet{background:#fffdf7;border:1px solid #dbcdb9;border-radius:10px;box-shadow:0 3px #e7dac6}
+article{padding:15px 24px 16px}article b{display:block;font-size:24px;margin:5px 0}small{color:#5f4c59;font-size:15px;font-weight:bold}article span{font-size:13px;color:#766871}
+.ok{color:#096253}.muted{color:#875123}b:before,i:before{display:inline-block;content:"";width:9px;height:9px;background:currentColor;margin-right:10px;border-radius:50%;vertical-align:3px}
+.sheet{margin-top:22px;padding:17px 23px 10px;overflow:auto}aside{padding-bottom:13px}aside strong{color:#086258;font-size:16px}
+table{width:100%;border-collapse:collapse;white-space:nowrap}th{text-align:left;font-size:13px;background:#f5eddd;color:#745349}
+td,th{padding:10px 14px}td{border-bottom:1px solid #eee6d8}tr:last-child td{border:none}
+td:last-child,th:last-child{text-align:right;font-variant-numeric:tabular-nums}code{color:#5a4a61;font:14px Consolas,monospace}i{font-size:13px;font-style:normal;background:#dff0e8;padding:4px 12px;border-radius:5px;font-weight:bold}
+i.muted{background:#ffebcf}i:before{width:6px;height:6px;margin-right:6px;vertical-align:2px}
+footer{padding-top:18px;color:#6e6170;font-size:13px}img{width:200px;height:44px;object-fit:contain;image-rendering:pixelated}
+@media(max-width:720px){.grid{grid-template-columns:1fr;gap:10px}section,nav,footer{flex-wrap:wrap}article{padding:12px}h1{font-size:25px}footer img{display:none}td,th{padding:8px}.sheet{padding:12px}}
+</style>
+<header><nav><strong>十年见　/　时光列车</strong><span>江岸站　·　只读后台</span></nav></header>
+<main>
+<section><div><h1>服务运行面板</h1><p>本机服务　127.0.0.1:{{PORT}}　｜　检查时间　{{NOW}}</p></div><a href="/">重新检查 ↻</a></section>
+<div class="grid">{{PANELS}}</div>
+<div class="sheet"><aside><h2>接口与资源检查</h2><strong>{{TOTAL}} 正常</strong></aside>
+<table><thead><tr><th>检查项</th><th>请求</th><th>状态</th><th>本次耗时</th></tr></thead><tbody>{{ROWS}}</tbody></table></div>
+<footer><span>只读取服务状态与静态资源，不读取信件、取信码或邮箱。云端配置状态不代表实际调用结果。</span><img src="/train.svg" alt=""></footer>
+</main></html>

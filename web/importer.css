@@ -1,0 +1,52 @@
+/* 仅作用在导入窗口，沿用原有车票纸色、印章和按钮。 */
+#memoryImport [hidden] {display:none}
+#importTitle {display:flex;align-items:center;gap:13px;outline:none;margin-bottom:10px}
+#importStep {
+  background:var(--teal);color:#fffbd9;padding:5px 9px;
+  font:bold 13px/1 Consolas,monospace;letter-spacing:.04em;border-radius:3px
+}
+#memoryImport p {font-size:14px;line-height:1.65}
+#memoryImport .fine {font-size:13px}
+#memoryImport code {font:13px/1.55 var(--pixel);padding:5px 8px;margin:5px 0;background:#f7e4bd}
+#memoryImport summary {font-weight:700;margin:10px 0 0}
+#memoryImport summary:focus-visible,#importFormat:focus-visible {outline:3px solid #ffa624;outline-offset:2px}
+.import-ticket {
+  padding:13px 15px 11px;border:2px dashed #c99c6c;
+  background:#fff9e7;border-radius:7px;margin:14px 0
+}
+.import-ticket .row {flex-wrap:wrap;gap:8px}
+.import-ticket .fine {margin-top:10px}
+.import-label {margin:12px 0 6px}
+#importLabel {overflow-wrap:anywhere;min-width:0;color:var(--teal)}
+#importFormat {
+  font:14px var(--pixel);padding:5px 6px;
+  background:#fffdf1;color:var(--wine);border:1px solid #bb8861;border-radius:4px
+}
+#memoryImport textarea {padding:8px 11px;line-height:1.55;min-height:3.5em}
+#memoryImport textarea::placeholder {color:#836b61}
+#memoryImport textarea[aria-invalid=true] {border-color:var(--brick)}
+.import-route {margin:14px 0 10px;position:relative}
+.import-route:before {content:"";position:absolute;left:15px;top:0;bottom:20px;border-left:3px dashed var(--line)}
+.import-stop {position:relative;margin-top:12px}
+.import-stop .row {margin-bottom:6px}
+.import-stop label {display:flex;align-items:center;color:var(--teal);gap:8px}
+.import-stop b {background:var(--teal);color:#fffbd9;padding:4px 8px;font:bold 14px/1 Consolas,monospace;border-radius:3px}
+.import-count {font:13px Consolas,monospace;color:#715343}
+.import-stop:has([aria-invalid=true]) .import-count {color:var(--brick);font-weight:700}
+#memoryImport .import-replace {font-size:14px;padding:10px;background:#f3ddb4;color:var(--wine);margin:12px 0}
+#importStatus {color:#992f2a;margin-top:10px}
+#importStatus:empty {display:none}
+.import-actions {border-top:2px dashed var(--line);padding-top:13px;margin-top:15px;flex-wrap:wrap}
+.import-actions .plain {min-height:40px}
+#importClear {margin-right:auto}
+@media(max-width:480px){
+  #memoryImport .row {gap:8px}
+  #memoryImport .btn:not(.small) {font-size:14px;padding-inline:10px;gap:5px}
+  #memoryImport .plain {font-size:13px;gap:4px}
+  #memoryImport .import-ticket {padding:10px;margin:11px 0}
+  #memoryImport .import-ticket .fine {font-size:12px}
+  #memoryImport .import-actions {margin-top:11px;padding-top:9px}
+  #importFormat {font-size:16px}
+}
+#memoryImport #importFree.plain{color:var(--teal);white-space:nowrap}
+@media(max-width:420px){#memoryImport .import-actions{gap:5px}#memoryImport #importPreview{padding-inline:7px;font-size:13px}#memoryImport #importPreview svg{display:none}}

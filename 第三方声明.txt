@@ -1,0 +1,10 @@
+Third-party attribution (packager notice; not an invented upstream NOTICE)
+Qwen/Qwen2.5-0.5B-Instruct-GGUF — Copyright 2024 Alibaba Cloud, Apache-2.0.
+llama.cpp b12923 / commit 02227e87aee6eb68bb4841e7dd0a351aeba18560 — MIT and preserved component notices.
+LLVM OpenMP runtime — original release LICENSE-LLVM-OpenMP retained verbatim.
+All upstream LICENSE/NOTICE/COPYING files found in that source snapshot are provided as text;
+the full unchanged source archive additionally retains embedded third-party license blocks.
+The Windows AI edition includes the offline model and runtime with notices under model/licenses.
+The source-only edition omits model weights, runtime and runtime notices.
+Microsoft VCLibs desktop CRT and optional download utilities are not redistributed by this project.
+The launcher is a separate utility; no upstream model/runtime binary was modified.
