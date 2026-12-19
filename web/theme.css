@@ -1,0 +1,63 @@
+/* 深色像素夜景为默认；浅色主题由 html[data-theme='light'] 启用（theme.js 记忆选择，右上角 ☀/☾ 按钮切换） */
+html[data-theme='light'] {
+  color-scheme: light;
+  background: #f6ecd4;
+  color: #312339;
+}
+html[data-theme='light'] body {
+  background: #f6ecd4;
+  color: #312339;
+}
+html[data-theme='light'] #world {
+  opacity: 0.18;
+  filter: grayscale(0.35) brightness(1.25);
+}
+html[data-theme='light'] #shade {
+  background: #f6ecd400;
+}
+html[data-theme='light'] header,
+html[data-theme='light'] footer {
+  color: #3a2340;
+  text-shadow: none;
+}
+html[data-theme='light'] #brand {
+  text-shadow: none;
+}
+html[data-theme='light'] #brand span {
+  border-left-color: #8a6a70;
+}
+html[data-theme='light'] nav button {
+  background: #fff7e2;
+  border-color: #6a4a58;
+  color: #3a2340;
+  box-shadow: inset 0 2px #fff, 0 2px #c9a97a;
+}
+html[data-theme='light'] .splash {
+  color: #3a2340;
+}
+html[data-theme='light'] .routeLine {
+  color: #5a3a4a;
+  text-shadow: none;
+}
+html[data-theme='light'] .routeLine i,
+html[data-theme='light'] .routeLine i:before {
+  background: #7b5a5f;
+  box-shadow: none;
+}
+html[data-theme='light'] .strap {
+  background: #7a4a52;
+  color: #fff4d5;
+}
+html[data-theme='light'] .prompt {
+  background: #fff7e2;
+  color: #3a2340;
+  text-shadow: none;
+}
+html[data-theme='light'] .panel {
+  background: #fffaf0;
+  color: #312339;
+}
+html[data-theme='light'] #toast {
+  background: #3a2340;
+  color: #fff0d4;
+}
