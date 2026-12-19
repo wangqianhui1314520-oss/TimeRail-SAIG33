@@ -45,6 +45,53 @@
 
 <!-- ===== 以下为原 README 正文 ===== -->
 
+
+# 十年见 · 时光列车（SAIG 2026 · #33 · Mark印时间胶囊）
+
+> 三站访谈 → 自由写信 → 私密封存 → 十年后取信；像素风夜行列车场景，本地可用。
+
+## 一、评委速览
+
+| 检查项 | 状态 | 说明 |
+| --- | --- | --- |
+| 📱 手机适配 | ✅ 达标 | `web/style.css` 响应式（`@media(max-width:670px)` 等断点） |
+| 🌗 白色 / 深色双主题 | ✅ 达标 | `web/theme.css` + `web/theme.js`：右上角 ☀/☾ 按钮切换，localStorage 记忆（本轮新增浅色主题，原为深色像素夜景） |
+| 🐙 提交到 GitHub | ✅ 达标 | 即本仓库（公开） |
+| 🧾 代码管理 | ✅ 达标 | Git 历史完整；`tests/` 10 个测试、`交付资料/` 齐全 |
+| 🤖 AI 模型声明 | ✅ 已写明 | 本地 **Qwen2.5-0.5B-Instruct Q4_K_M**（llama.cpp 语义分类，按 `模型来源.json` 下载到 `model/models/qwen.gguf`）；可选 **DeepSeek**（`deepseek-flash` 云端访谈/AI 整理，需授权） |
+| 🖥️ 前后端分离 | ✅ 达标 | 前端 `web/`（原生 JS + SVG 像素场景）；后端 `server.py`（本机 18836） |
+| 🗄️ 数据库 | ✅ 达标 | SQLite（本机存信件、访谈与投递记录） |
+| 🎬 演示视频 | ⚠️ 无视频 | `交付资料/一页说明.pdf`、`作品介绍.txt`、`截图/` 6 张、示例信 PDF；`start.cmd` 可当场跑 |
+
+## 二、项目亮点
+
+- **三站访谈 + 自由写信**：访谈引导 → 写信 → 核对 → 封存 → 到期取信，完整时间胶囊流程。
+- **像素风夜行列车场景**：`web/art/` 五张 SVG 场景（field / night / postman / river / train）+ `journey.js`。
+- **双模型可选**：本地 Qwen 做语义分类（离线）；DeepSeek 做访谈整理（需要授权才发送）。
+- **NFC 只写取信网址不写取信码**；`定时投递.cmd`、`开通邮件.cmd`、`backend_status.py` 只读后台面板（18839）。
+- 「十句首测」、三站导入示例 `三站导入示例.txt`、示例信与信封贴 PDF。
+
+## 三、文件清单与说明
+
+| 文件 / 目录 | 说明 |
+| --- | --- |
+| `README.md` | 本文件 + 原说明 |
+| `server.py` | 本机 HTTP 服务（127.0.0.1:18836）：页面 + 接口 |
+| `backend.html` / `backend_status.py` | 只读后台运行面板页 / 状态检查脚本（18839） |
+| `interview.py` | 三站访谈逻辑 |
+| `deepseek_api.py` | 可选 DeepSeek 适配（`deepseek-flash`） |
+| `delivery.py` / `dispatch_due.py` / `mail_windows.ps1` | 投递逻辑 / 定时投递 / 邮件发送脚本 |
+| `model.json` / `模型来源.json` | 模型配置与来源、哈希 |
+| `start.cmd`、`定时投递.cmd`、`开通邮件.cmd`、`配置DeepSeek.cmd` | Windows 启动与配置脚本 |
+| `多第三方声明.txt` / `邮件部署.md` | 第三方许可 / 邮件部署说明 |
+| `web/` | 前端：`index.html`、`style.css`、`theme.css`、`theme.js`、`app.js`、`journey.js`、`letter.js`、`platform.js`、`importer.js`/`importer.css`、`art/` 5 张 SVG 场景 |
+| `tests/` | 10 个测试：`backend_test.py`、`browser_test.py`、`deepseek_test.py`、`dispatch_test.py`、`mail_test.py`、`importer_test.js` 等 |
+| `交付资料/` | `一页说明.pdf`、`三站导入示例.txt`、`作品介绍.txt`、`时光列车-信封贴与封条.pdf`、`时光列车-示例信.pdf`、`截图/` 6 张 |
+
+---
+
+<!-- ===== 以下为原 README 正文 ===== -->
+
 # 十年见 · 时光列车
 
 **SAIG 2026 · #33 Mark印时间胶囊**　｜　写一封给十年后的信
